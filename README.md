@@ -19,25 +19,39 @@ Order Date, Month, Year, Customer Name, State, Category, Sub-Category, Product N
 
 ## Process
 1. Data Cleaning & Preparation
+ 
 •	Removed duplicates and ensured all sales/profit figures were numeric.
+
 •	Checked for missing values in all colunms.
 
 2. Column Derivations
+   
 •	Month and year columns were calculated using formula.
+
 •	Total Sales: Calculated as Sales × Quantity for each transaction.
 
 3. Pivot Tables & Aggregations
+
 •	Total Sales & Profit: Summarized using pivot tables to calculate the overall revenue and profit.
+
 •	Profit by Year and Category: Pivoted by Year and Category with summed profits.
+
 •	Sales by Subcategory: Aggregated Sub-Category sales for product-level performance analysis.
+
 •	Customer Count by Year: Counted distinct customers per year using pivot tables.
+
 •	Sales by Month: Summed total sales for each month to observe seasonality.
+
 •	Top 10 Customer Profits: Ranked customers by profit contribution.
+
 •	Sales by State: Aggregated sales by state for geographic comparison.
 
 4. Visualization (Excel Dashboards)
+   
 •	Used bar charts, line graphs, donut charts and maps for easy interpretation.
+
 •	Applied conditional formatting and slicers (filters by Category, Year and Month).
+
 •	Combined charts into a dashboard view for quick insights
 
 ## Dashboard
